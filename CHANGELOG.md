@@ -4,6 +4,8 @@ All notable changes to this project. Versions follow [semantic versioning](https
 
 ## Unreleased
 
+- The site has its own icon, in the browser tab and on the home screen (`icons/`).
+
 ## 2.4.2 (2026-11-16)
 
 - Låda Glass 2.2.0 → 2.2.1: bug fixes only; the app's behaviour doesn't change.
