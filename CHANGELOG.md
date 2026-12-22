@@ -4,6 +4,8 @@ All notable changes to this project. Versions follow [semantic versioning](https
 
 ## Unreleased
 
+## 2.4.3 (2026-12-22)
+
 - The site has its own icon, in the browser tab and on the home screen (`icons/`).
 
 ## 2.4.2 (2026-11-16)
